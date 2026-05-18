@@ -1,9 +1,9 @@
 # ĐỒ ÁN MÔN HỌC: CỜ CARO AI (MINIMAX & ALPHA-BETA PRUNING)
 
 **Danh sách thành viên nhóm:**
-1. Nguyễn Thành Nam - [Điền MSSV của bạn]
-2. [Họ và tên thành viên 2] - [Điền MSSV 2]
-3. [Họ và tên thành viên 3] - [Điền MSSV 3]
+1. Nguyễn Thành Nam - 23020295
+2. Phạm Văn Lập - 23020285
+3. Nguyễn Anh Vũ - 23020320
 
 ---
 
