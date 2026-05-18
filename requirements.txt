@@ -1,0 +1,5 @@
+# Dự án này chỉ sử dụng các thư viện chuẩn (Standard Library) của Python.
+# Bao gồm: tkinter, time, threading, copy, enum, typing, sys.
+# Do đó, KHÔNG cần cài đặt thêm bất kỳ thư viện bên ngoài nào qua pip.
+
+# Bạn có thể bỏ qua lệnh 'pip install -r requirements.txt'.
