@@ -2,8 +2,8 @@
 
 **Danh sách thành viên nhóm:**
 1. Phạm Văn Lập - 23020285
-2. Nguyễn Thành Nam - 23020295
-3. Nguyễn Anh Vũ - 23020320
+2. Nguyễn Anh Vũ - 23020320
+3. Nguyễn Thành Nam - 23020295
 
 ---
 
